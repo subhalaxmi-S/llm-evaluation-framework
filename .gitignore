@@ -1,0 +1,21 @@
+# Virtual environment - never commit this (hundreds of MB)
+venv/
+
+# API keys - Never commit this
+.env
+
+# Python cache files - auto-generated, not source code
+__pycache__/
+*.pyc
+*.pyo
+
+#Pytest cache
+.pytest_cache/
+
+#Generated reports - those are outputs, not source
+reports/*.html
+reports/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
